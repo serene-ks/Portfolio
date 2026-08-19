@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kanishka Singh - Computer Science Student & Developer Portfolio.">
+    <title>Kanishka Singh | Developer Portfolio</title>
+
+    <!-- Google Fonts: Inter for clean typography & JetBrains Mono for code elements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo">Kanishka Singh</a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                
+                <!-- Left Intro Content -->
+                <div class="hero-text">
+                    <div class="hero-label">ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING</div>
+                    <h1 class="hero-name">Building software with utility & design.</h1>
+                    
+                    <div class="hero-role">
+                        <span id="typingRole" class="role-text"></span>
+                    </div>
+
+                    <p class="hero-intro">
+                        B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning building clean, database-driven web applications and software architectures. Focused on developing highly usable systems that connect elegant interfaces with secure, robust backends.
+                    </p>
+
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <span class="meta-title">Location:</span>
+                            <span class="meta-val">Uttar Pradesh, India</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-title">Interests:</span>
+                            <span class="meta-val">AI integrations, AI Agent, databases, ML Models</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="assets/resume.pdf" download class="btn btn-primary">Download CV</a>
+                        <a href="#projects" class="btn btn-secondary">Explore Work</a>
+                        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                    </div>
+                </div>
+
+                <!-- Right Profile Photo -->
+                <div class="hero-image-container">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/photo.jpeg" alt="Kanishka Singh" class="profile-photo">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-heading">About</h2>
+                
+                <div class="about-grid">
+                    <div class="about-lead">
+                        <p>I value clean structure, sensible data architecture, and software that addresses real-world complexity without unnecessary fluff.</p>
+                    </div>
+                    <div class="about-body">
+                        <p>
+                            I am a second-year AIML student with a hands-on approach to programming. Rather than styling templates, I focus on understanding data flow, optimizing database structures, and integrating machine learning APIs into modular applications.
+                        </p>
+                        <p>
+                            Whether building a Gov-Tech complaint prioritizer for hackathons or constructing full-stack FastAPI review utilities, I enjoy researching the optimal tools for the job, writing maintainable documentation, and refining the end-user interface.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-heading">Technical Skills</h2>
+
+                <div class="skills-editorial">
+                    <!-- Languages -->
+                    <div class="skills-group">
+                        <h3 class="skills-group-title">Languages</h3>
+                        <ul class="skills-tags">
+                            <li>Python</li>
+                            <li>C</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>SQL (PostgreSQL/SQLite)</li>
+                            
+                        </ul>
+                    </div>
+
+                    <!-- Frameworks & Databases -->
+                    <div class="skills-group">
+                        <h3 class="skills-group-title">Frameworks & Databases</h3>
+                        <ul class="skills-tags">
+                            <li>FastAPI</li>
+                            <li>Supabase</li>
+                            <li>MongoDB</li>
+                            <li>SQLAlchemy</li>
+                            <li>REACT (VITE)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Web & Developer Tools -->
+                    <div class="skills-group">
+                        <h3 class="skills-group-title">Developer Tooling</h3>
+                        <ul class="skills-tags">
+                            <li>HTML5 / CSS3</li>
+                            <li>Git & GitHub</li>
+                            <li>REST APIs</li>
+                            <li>OpenStreetMap API</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-heading">Selected Projects</h2>
+
+                <div class="projects-list">
+                    
+                    <!-- Featured Project: CPA (Case Study Layout) -->
+                    <article class="project-featured">
+                        <div class="featured-image-container">
+                            <img src="assets/images/cpa_project.jpeg" alt="Complaint Prioritization AI Project Showcase" class="featured-image">
+                        </div>
+                        
+                        <div class="featured-content">
+                            <div class="project-meta-label">Featured Case Study — Brainwave 2.0 Hackathon</div>
+                            <h3 class="project-featured-title">CPA — Complaint Prioritization AI</h3>
+                            <p class="project-featured-tagline">AI-Powered Smart City Complaint Management System</p>
+                            
+                            <p class="project-desc">
+                                Created as a member of Team "Enigma Code" to tackle urban administration bottlenecks. CPA is an intelligent web system that automatically prioritizes and routes public complaints based on urgency, severity, and public impact, ensuring immediate dispatch for emergencies like accidents and infrastructure collapses.
+                            </p>
+                            
+                            <div class="featured-specs">
+                                <div class="spec-col">
+                                    <h4>Role & Contribution</h4>
+                                    <p>Developed core web layouts, client dashboards, and integrated interactive OpenStreetMap APIs for citizen geo-tagging.</p>
+                                </div>
+                                <div class="spec-col">
+                                    <h4>Key Features</h4>
+                                    <p>Rule-based emergency detection, dynamic priority scaling, administrative dashboards, and automated department routing.</p>
+                                </div>
+                            </div>
+
+                            <div class="project-tech">
+                                <span>Flask</span>
+                                <span>Python</span>
+                                <span>MongoDB</span>
+                                <span>JavaScript</span>
+                                <span>OpenStreetMap API</span>
+                                <span>Speech-to-Text</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/wizm0hit/CPA" target="_blank" rel="noopener" class="btn-link">View Repository (GitHub - DEVELOPMENT MODE) &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Secondary Projects Row -->
+                    <div class="projects-grid">
+                        
+                        <!-- Project 2: CodeAnalyzer -->
+                        <article class="project-card">
+                            <div class="project-card-header">
+                                <div class="project-type">Full-Stack Application</div>
+                                <h3 class="project-title">CodeAnalyzer</h3>
+                            </div>
+                            <p class="project-desc">
+                                An AI-powered code review platform. Users upload code snippets to detect bugs, analyze structural complexity, receive optimization suggestions, and view corrected code side-by-side using Google Gemini LLM.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>FastAPI</span>
+                                <span>Gemini API</span>
+                                <span>SQLite</span>
+                                <span>SQLAlchemy</span>
+                                <span>HTML/JS</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/serene-ks/code_analyzer" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+                                <a href="https://serene-ks.github.io/code_analyzer/" target="_blank" rel="noopener" class="link-btn primary">Live Application (DEVELOPMENT MODE)</a>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Sales Dashboard -->
+                        <article class="project-card">
+                            <div class="project-card-header">
+                                <div class="project-type">Summer Bootcamp Project 2026</div>
+                                <h3 class="project-title">Sales Dashboard</h3>
+                            </div>
+                            <p class="project-desc">
+                                A database-driven dashboard representing analytics and key performance metrics. Designed to track sales representative pipelines, calculate team revenue metrics, and filter records by date ranges dynamically.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Supabase SQL</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/serene-ks/dashboard_bootcamp" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+                                <a href="https://serene-ks.github.io/dashboard_bootcamp/" target="_blank" rel="noopener" class="link-btn primary">Live Application</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Education Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-heading">Timeline</h2>
+
+                <div class="timeline">
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Bachelor of Technology in Artificial Intelligence and Machine Learning</h3>
+                            <p class="timeline-detail">Focusing on object-oriented systems, data structures, algorithm design, software engineering lifecycle, and database systems.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">2025-Winter</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">FastAPI & AI Integration Projects</h3>
+                            <p class="timeline-detail">Built full-stack utilities linking FastAPI web servers with Cloud AI (Gemini Generative API) and local relational database schemas (SQLite + SQLAlchemy).</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">2026-Summer</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Database Bootcamp Training</h3>
+                            <p class="timeline-detail">Completed intensive database developer training, focusing on PostgreSQL, data dashboard creation, tracking pipelines, and Supabase cloud endpoints.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-heading">Get in Touch</h2>
+
+                <div class="contact-grid">
+                    
+                    <!-- Direct Info -->
+                    <div class="contact-info">
+                        <p class="contact-subtext">If you want to discuss a project, ask about my work, or connect, feel free to drop a message or reach out through my active profiles.</p>
+                        
+                        <ul class="contact-list">
+                            <li>
+                                <span class="contact-label">Email:</span> 
+                                <a href="mailto:https://serene08ks@gmail.com" class="contact-value">serene08ks@gmail.com</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">GitHub:</span> 
+                                <a href="https://github.com/serene-ks/" target="_blank" rel="noopener" class="contact-value">https://github.com/serene-ks/</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">LinkedIn:</span> 
+                                <a href="https://www.linkedin.com/in/kanishka-singh-b115333a0/" target="_blank" rel="noopener" class="contact-value">https://www.linkedin.com/in/kanishka-singh-b115333a0/</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your email address">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Your message..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                        <p id="formStatus" class="form-status"></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Kanishka Singh. Developed with plain HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
